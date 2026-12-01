@@ -53,9 +53,9 @@ jobs:
         if: matrix.arch == 'amd64'
         run: rockcraft test
 
-      # the test suite fails on arm64 (snapcraft#6597)
+      # the test suite fails on non-amd64 (snapcraft#6597)
       - name: Build rock
-        if: matrix.arch == 'arm64'
+        if: matrix.arch != 'amd64'
         run: rockcraft pack
 
       - name: Upload rock
@@ -67,7 +67,7 @@ jobs:
 
   publish-rock:
     name: publish-rock (${{ matrix.rock }})
-    runs-on: [self-hosted, amd64]
+    runs-on: [self-hosted, amd64, medium, generic]
     needs: [build-and-test-rock]
     # Not on pull requests; only when they're merged
     if: github.event_name == 'push'
