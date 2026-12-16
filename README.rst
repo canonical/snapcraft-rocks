@@ -1,6 +1,12 @@
 Snapcraft rocks
 ===============
 
+.. attention::
+
+   This repository has been archived and is no longer maintained. Snapcraft
+   rocks are now maintained in the `Snapcraft repository
+   <https://github.com/canonical/snapcraft>`_.
+
 `Snapcraft <https://www.snapcraft.io>`_ `rocks <https://canonical-rockcraft.readthedocs-hosted.com/en/latest/explanation/rocks/#rocks-explanation>`_ are OCI-compliant container images with different versions of Snapcraft to create snaps.
 
 Each rock in this repository bundles a specific version of Snapcraft, targeting
